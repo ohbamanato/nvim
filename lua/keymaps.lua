@@ -15,7 +15,10 @@ map('n', '<Leader>q', ':q\n', { noremap = true })
 map('n', '<Leader>wq', ':wq\n', { noremap = true })
 
 -- open terminal
-map('n', '<Leader>tt', ':terminal\n', { noremap = true })
+map('n', '<Leader>tt', ':terminal<CR>', { noremap = true })
+
+-- exit terminal mode with Esc
+map('t', '<Esc>', '<C-\\><C-n>', { noremap = true })
 
 map('i', '<C-k>', '<Up>', {})
 map('i', '<C-j>', '<Down>', {})
